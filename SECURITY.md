@@ -19,11 +19,3 @@ filesystem access to the service account.
 The former demo administrator credential is automatically demoted on startup
 when its known legacy password is detected. Create a new administrator using
 the bootstrap settings above before relying on administrative features.
-
-## Updating an existing checkout
-
-Back up `phishing_history.db` before updating an older checkout that tracks it.
-After updating, restore your local copy or set `DATABASE_PATH` to its location.
-Keep SQLite and session keys outside Git. If a previously committed key was
-used in a deployment, replace it there. Removing a file from the current tree
-leaves past commits intact.
